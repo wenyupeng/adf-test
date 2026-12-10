@@ -1,0 +1,16 @@
+{
+	"name": "jd-engineer-df",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "australiaeast",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "54b17e48-d925-421a-9209-d963ef0cb3f6",
+		"tenantId": "3070cf31-9faa-4751-ab4f-f4990da10649"
+	}
+}
